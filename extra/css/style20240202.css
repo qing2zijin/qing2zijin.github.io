@@ -91,14 +91,14 @@ body{
 	width:100%;
 }
 #lftcol{
-	max-width:25%;
+	max-width:20%;
 	float:left;
 	padding:0 10px 0 10px;
 	overflow:auto;
 	min-height:60vh
 }
 #rgtcol{
-	max-width:75%;
+	max-width:80%;
 	min-height:60vh;
 	/* float:left; */
 	overflow:auto;
